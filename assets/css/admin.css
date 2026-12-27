@@ -1,0 +1,72 @@
+.rsft-wrap{max-width:1100px}
+.rsft-title{display:flex;align-items:center;gap:.5rem;font-weight:700}
+.rsft-title small{font-size:12px;color:#787c82;font-weight:400}
+.rsft-logo{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff;font-size:20px}
+.rsft-status{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:14px 18px;border-radius:8px;margin:12px 0 16px;border-inline-start:5px solid #46b450;background:#f0faf2}
+.rsft-status.is-hidden{border-color:#dc3232;background:#fcf0f0}
+.rsft-status.is-off{border-color:#999;background:#f3f4f5}
+.rsft-status-main{display:flex;flex-direction:column;gap:2px}
+.rsft-status-sub{color:#50575e;font-size:12px}
+.rsft-panel{background:#fff;border:1px solid #dcdcde;border-top:0;padding:20px 24px 28px;border-radius:0 0 8px 8px}
+.rsft-panel h2{margin-top:1.4em}.rsft-panel h2:first-child{margin-top:.3em}
+.rsft-table{margin:14px 0}
+.rsft-table input[type=text]{width:100%;max-width:200px}
+.rsft-table .rsft-code{width:80px;text-transform:uppercase;font-weight:600}
+.rsft-table .rsft-rate-input{font-weight:700;width:130px}
+.rsft-table td,.rsft-table th{vertical-align:middle}
+.rsft-new-row{opacity:.85}
+.rsft-switch{display:inline-flex;align-items:center;gap:.5rem;margin:8px 0 4px}
+.rsft-chip{display:inline-block;border:1px solid #c3c4c7;border-radius:999px;padding:3px 12px;margin:0 6px 6px 0;background:#f6f7f7}
+.rsft-indent{margin-inline-start:26px}
+.rsft-calc{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+#rsft-calc-out{font-size:18px;color:#0f766e}
+.rsft-inline-form{display:inline-block;margin:0 6px 6px 0}
+.rsft-actions{display:flex;gap:6px}
+.rsft-status-table th{width:300px}
+.rsft-help li{margin-bottom:6px}
+.rsft-suggest.is-loading{opacity:.6;pointer-events:none}
+.rsft-suggest-msg{display:block;font-size:11px;color:#b32d2e}
+.rsft-badge{display:inline-block;margin-inline-start:4px;padding:0 6px;border-radius:3px;background:#e0f2f1;color:#0f766e;font-size:11px;font-weight:600}
+.rsft-badge-error{background:#fcf0f1;color:#b32d2e}
+.rsft-admin-conv{color:#0f766e;font-weight:600}
+[dir=rtl] .rsft-chip{margin:0 0 6px 6px}
+.rsft-layout{display:grid;grid-template-columns:1fr 280px;gap:16px;align-items:start}
+@media (max-width:1000px){.rsft-layout{grid-template-columns:1fr}}
+.rsft-layout .rsft-panel{border-top:0}
+.rsft-upsell{background:linear-gradient(160deg,#062a2b,#0f766e);color:#fff;border-radius:10px;padding:18px 20px}
+.rsft-upsell h3{color:#fff;margin:0 0 8px;font-size:15px}
+.rsft-upsell ul{margin:0 0 14px;padding-inline-start:18px;list-style:disc;font-size:13px}
+.rsft-upsell li{margin-bottom:4px}
+.rsft-upsell a:not(.button){color:#99f6e4}
+.rsft-upsell .button-primary{background:#f59e0b;border-color:#f59e0b;color:#1f2937;font-weight:600}
+.rsft-teaser{font-size:12.5px;color:#50575e;margin-top:10px}
+.rsft-tab-pro{color:#b45309!important;font-weight:600}
+.rsft-compare td:nth-child(n+2),.rsft-compare th:nth-child(n+2){text-align:center;width:90px}
+
+.rsft-layout-single{grid-template-columns:1fr}
+
+.rsft-howto{background:#f0faf9;border:1px solid #cfe9e5;border-inline-start:4px solid #0f766e;border-radius:6px;padding:10px 16px;margin:12px 0 14px}
+.rsft-howto p{margin:6px 0}.rsft-howto .rsft-example{color:#0f5b55}
+.rsft-banner{display:flex;gap:16px;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#062a2b,#0f766e);color:#fff;border-radius:10px;padding:14px 18px;margin:0 0 14px}
+.rsft-banner-text{display:flex;flex-direction:column;gap:3px;font-size:13px;max-width:760px}.rsft-banner-text strong{font-size:14.5px}
+.rsft-banner-actions{display:flex;gap:12px;align-items:center;white-space:nowrap}
+.rsft-banner .button-primary{background:#f59e0b;border-color:#f59e0b;color:#1f2937;font-weight:600}
+.rsft-banner .rsft-dismiss{color:#99f6e4;font-size:12px}
+@media (max-width:782px){.rsft-banner{flex-direction:column;align-items:flex-start}}
+.rsft-pro-badge{display:inline-block;background:#f59e0b;color:#1f2937;font-size:10px;font-weight:700;border-radius:3px;padding:1px 6px;margin-inline-end:4px;letter-spacing:.04em}
+.rsft-teaser{background:#fff8ec;border:1px solid #f5dfb8;border-radius:6px;padding:8px 12px;font-size:12.5px}
+.rsft-product-note{color:#0f5b55}
+.rsft-footer{margin-top:22px;padding:14px 4px 4px;border-top:1px solid #dcdcde;text-align:center;color:#646970}
+.rsft-footer .rsft-by{margin:0 0 8px;font-size:12.5px}
+.rsft-reminder{max-width:760px;margin:0 auto;opacity:.85}
+.rsft-reminder p{margin:3px 0}
+.rsft-reminder .rsft-ar{font-size:14px;line-height:1.9;color:#3c434a}
+.rsft-reminder .rsft-en{font-size:11.5px;font-style:italic;margin-bottom:8px}
+.rsft-reminder .rsft-salawat{font-size:13px;margin-top:6px}
+
+.rsft-footer .rsft-contact{margin:0 0 10px;font-size:12px}
+
+.rsft-setup{background:#fff8e5;border:1px solid #f0d58a;border-inline-start:4px solid #dba617;border-radius:6px;padding:10px 16px;margin:12px 0 14px}
+.rsft-setup ol{margin:8px 0 4px;padding-inline-start:22px}.rsft-setup li{margin:5px 0}
+.rsft-setup li.done{color:#1e6b3a}.rsft-setup li.done::marker{content:"✓ ";font-weight:700}.rsft-setup li.todo::marker{font-weight:700}
+.rsft-setup-warn{color:#8a2424;font-weight:600;margin:6px 0 2px}
